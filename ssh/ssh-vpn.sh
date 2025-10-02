@@ -19,7 +19,7 @@ commonname=givpn.my.id
 email=admin@givpn.my.id
 
 # simple password minimal
-curl -sS https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/password | openssl aes-256-cbc -d -a -pass pass:scvps07gg -pbkdf2 > /etc/pam.d/common-password
+curl -sS https://raw.githubusercontent.com/yudabp/Example/main/ssh/password | openssl aes-256-cbc -d -a -pass pass:scvps07gg -pbkdf2 > /etc/pam.d/common-password
 chmod +x /etc/pam.d/common-password
 
 # go to root
@@ -127,13 +127,13 @@ apt -y install nginx
 cd
 rm /etc/nginx/sites-enabled/default
 rm /etc/nginx/sites-available/default
-wget -O /etc/nginx/nginx.conf "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/nginx.conf"
+wget -O /etc/nginx/nginx.conf "https://raw.githubusercontent.com/yudabp/Example/main/ssh/nginx.conf"
 mkdir -p /home/vps/public_html
 /etc/init.d/nginx restart
 
 # install badvpn
 cd
-wget -O /usr/bin/badvpn-udpgw "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/newudpgw"
+wget -O /usr/bin/badvpn-udpgw "https://raw.githubusercontent.com/yudabp/Example/main/ssh/newudpgw"
 chmod +x /usr/bin/badvpn-udpgw
 sed -i '$ i\screen -dmS badvpn badvpn-udpgw --listen-addr 127.0.0.1:7100 --max-clients 500' /etc/rc.local
 sed -i '$ i\screen -dmS badvpn badvpn-udpgw --listen-addr 127.0.0.1:7200 --max-clients 500' /etc/rc.local
@@ -259,7 +259,7 @@ echo 'Please send in your comments and/or suggestions to zaf@vsnl.com'
 # banner /etc/issue.net
 sleep 1
 echo -e "[ ${green}INFO$NC ] Settings banner"
-wget -q -O /etc/baner.rere "https://raw.githubusercontent.com/Rerechan02/Example/main/issue.net"
+wget -q -O /etc/baner.rere "https://raw.githubusercontent.com/yudabp/Example/main/issue.net"
 chmod +x /etc/baner.rere
     echo "Banner /etc/baner.rere" >> /etc/ssh/sshd_config
 sed -i 's@DROPBEAR_BANNER=""@DROPBEAR_BANNER="/etc/baner.rere"@g' /etc/default/dropbear
@@ -272,11 +272,11 @@ cat> /etc/baner.rere << END
 <font color ='red'>- No Spamming !!!</font><br>
 <font color ='red'>- No Playstation Site !!!</font><br>
 <font color ='red'>- No Ilegal Activities !!!</font><br>
-<font color="white">Report Server Down? : t.me/Rerechan02</font><br>
+<font color="white">Report Server Down? : t.me/yudabp</font><br>
 END
 
 #install bbr dan optimasi kernel
-wget https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/bbr.sh && chmod +x bbr.sh && ./bbr.sh
+wget https://raw.githubusercontent.com/yudabp/Example/main/ssh/bbr.sh && chmod +x bbr.sh && ./bbr.sh
 
 # blockir torrent
 iptables -A FORWARD -m string --string "get_peers" --algo bm -j DROP
@@ -298,55 +298,55 @@ netfilter-persistent reload
 # download script
 cd /usr/bin
 # menu
-wget -O menu "https://raw.githubusercontent.com/Rerechan02/Example/main/tema/1.sh"
-wget -O tema "https://raw.githubusercontent.com/Rerechan02/Example/main/tema/tema.sh"
-wget -O xmenu "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/xmenu.sh"
-wget -O tmenu "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/tmenu.sh"
-wget -O menu-vmess "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/menu-vmess.sh"
-wget -O menu-vless "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/menu-vless.sh"
-wget -O running "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/running.sh"
-wget -O clearcache "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/clearcache.sh"
-wget -O menu-trgo "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/menu-trgo.sh"
-wget -O menu-trojan "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/menu-trojan.sh"
+wget -O menu "https://raw.githubusercontent.com/yudabp/Example/main/tema/1.sh"
+wget -O tema "https://raw.githubusercontent.com/yudabp/Example/main/tema/tema.sh"
+wget -O xmenu "https://raw.githubusercontent.com/yudabp/Example/main/menu/xmenu.sh"
+wget -O tmenu "https://raw.githubusercontent.com/yudabp/Example/main/menu/tmenu.sh"
+wget -O menu-vmess "https://raw.githubusercontent.com/yudabp/Example/main/menu/menu-vmess.sh"
+wget -O menu-vless "https://raw.githubusercontent.com/yudabp/Example/main/menu/menu-vless.sh"
+wget -O running "https://raw.githubusercontent.com/yudabp/Example/main/menu/running.sh"
+wget -O clearcache "https://raw.githubusercontent.com/yudabp/Example/main/menu/clearcache.sh"
+wget -O menu-trgo "https://raw.githubusercontent.com/yudabp/Example/main/menu/menu-trgo.sh"
+wget -O menu-trojan "https://raw.githubusercontent.com/yudabp/Example/main/menu/menu-trojan.sh"
 
 # menu ssh ovpn
-wget -O menu-ssh "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/menu-ssh.sh"
-wget -O usernew "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/usernew.sh"
-wget -O trial "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/trial.sh"
-wget -O renew "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/renew.sh"
-wget -O hapus "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/hapus.sh"
-wget -O cek "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/cek.sh"
-wget -O member "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/member.sh"
-wget -O delete "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/delete.sh"
-wget -O autokill "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/autokill.sh"
-wget -O ceklim "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/ceklim.sh"
-wget -O tendang "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/tendang.sh"
-wget -O del-ssh "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/del-ssh.sh"
+wget -O menu-ssh "https://raw.githubusercontent.com/yudabp/Example/main/menu/menu-ssh.sh"
+wget -O usernew "https://raw.githubusercontent.com/yudabp/Example/main/ssh/usernew.sh"
+wget -O trial "https://raw.githubusercontent.com/yudabp/Example/main/ssh/trial.sh"
+wget -O renew "https://raw.githubusercontent.com/yudabp/Example/main/ssh/renew.sh"
+wget -O hapus "https://raw.githubusercontent.com/yudabp/Example/main/ssh/hapus.sh"
+wget -O cek "https://raw.githubusercontent.com/yudabp/Example/main/ssh/cek.sh"
+wget -O member "https://raw.githubusercontent.com/yudabp/Example/main/ssh/member.sh"
+wget -O delete "https://raw.githubusercontent.com/yudabp/Example/main/ssh/delete.sh"
+wget -O autokill "https://raw.githubusercontent.com/yudabp/Example/main/ssh/autokill.sh"
+wget -O ceklim "https://raw.githubusercontent.com/yudabp/Example/main/ssh/ceklim.sh"
+wget -O tendang "https://raw.githubusercontent.com/yudabp/Example/main/ssh/tendang.sh"
+wget -O del-ssh "https://raw.githubusercontent.com/yudabp/Example/main/ssh/del-ssh.sh"
 
 # menu system
-wget -O menu-set "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/menu-set.sh"
-wget -O menu-domain "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/menu-domain.sh"
-wget -O add-host "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/add-host.sh"
-wget -O port-change "https://raw.githubusercontent.com/Rerechan02/Example/main/port/port-change.sh"
-wget -O certv2ray "https://raw.githubusercontent.com/Rerechan02/Example/main/xray/certv2ray.sh"
-wget -O menu-webmin "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/menu-webmin.sh"
-wget -O speedtest "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/speedtest_cli.py"
-wget -O about "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/Q"
-wget -O auto-reboot "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/auto-reboot.sh"
-wget -O restart "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/restart.sh"
-wget -O bw "https://raw.githubusercontent.com/Rerechan02/Example/main/menu/bw.sh"
-wget -O dns "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/dns.sh"
-wget -O netf "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/netf.sh"
+wget -O menu-set "https://raw.githubusercontent.com/yudabp/Example/main/menu/menu-set.sh"
+wget -O menu-domain "https://raw.githubusercontent.com/yudabp/Example/main/menu/menu-domain.sh"
+wget -O add-host "https://raw.githubusercontent.com/yudabp/Example/main/ssh/add-host.sh"
+wget -O port-change "https://raw.githubusercontent.com/yudabp/Example/main/port/port-change.sh"
+wget -O certv2ray "https://raw.githubusercontent.com/yudabp/Example/main/xray/certv2ray.sh"
+wget -O menu-webmin "https://raw.githubusercontent.com/yudabp/Example/main/menu/menu-webmin.sh"
+wget -O speedtest "https://raw.githubusercontent.com/yudabp/Example/main/ssh/speedtest_cli.py"
+wget -O about "https://raw.githubusercontent.com/yudabp/Example/main/menu/Q"
+wget -O auto-reboot "https://raw.githubusercontent.com/yudabp/Example/main/menu/auto-reboot.sh"
+wget -O restart "https://raw.githubusercontent.com/yudabp/Example/main/menu/restart.sh"
+wget -O bw "https://raw.githubusercontent.com/yudabp/Example/main/menu/bw.sh"
+wget -O dns "https://raw.githubusercontent.com/yudabp/Example/main/ssh/dns.sh"
+wget -O netf "https://raw.githubusercontent.com/yudabp/Example/main/ssh/netf.sh"
 
 # change port
-wget -O port-ssl "https://raw.githubusercontent.com/Rerechan02/Example/main/port/port-ssl.sh"
-wget -O port-ovpn "https://raw.githubusercontent.com/Rerechan02/Example/main/port/port-ovpn.sh"
+wget -O port-ssl "https://raw.githubusercontent.com/yudabp/Example/main/port/port-ssl.sh"
+wget -O port-ovpn "https://raw.githubusercontent.com/yudabp/Example/main/port/port-ovpn.sh"
 
 
-wget -O xp "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/xp.sh"
-wget -O acs-set "https://raw.githubusercontent.com/Rerechan02/Example/main/acs-set.sh"
+wget -O xp "https://raw.githubusercontent.com/yudabp/Example/main/ssh/xp.sh"
+wget -O acs-set "https://raw.githubusercontent.com/yudabp/Example/main/acs-set.sh"
 
-wget -O sshws "https://raw.githubusercontent.com/Rerechan02/Example/main/ssh/sshws.sh"
+wget -O sshws "https://raw.githubusercontent.com/yudabp/Example/main/ssh/sshws.sh"
 
 chmod +x menu
 chmod +x menu-vmess

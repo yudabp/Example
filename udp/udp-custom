@@ -9,10 +9,10 @@ echo "change to time GMT +0000"
 ln -fs /usr/share/zoneinfo/Africa/Accra /etc/localtime
 
 # install udp-custom
-wget "https://raw.githubusercontent.com/Rerechan02/Example/main/udp/udp-custom-linux-amd64" -O /root/udp/udp-custom &>/dev/null
+wget "https://raw.githubusercontent.com/yudabp/Example/main/udp/udp-custom-linux-amd64" -O /root/udp/udp-custom &>/dev/null
 chmod +x /root/udp/udp-custom
 
-wget "https://raw.githubusercontent.com/Rerechan02/Example/main/udp/config.json" -O /root/udp/config.json &>/dev/null
+wget "https://raw.githubusercontent.com/yudabp/Example/main/udp/config.json" -O /root/udp/config.json &>/dev/null
 chmod 644 /root/udp/config.json
 
 if [ -z "$1" ]; then
